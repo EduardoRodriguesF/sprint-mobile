@@ -1,0 +1,12 @@
+[
+  {
+    "id": 10,
+    "nome": "Cais 1",
+    "episRequeridos": ["CAPACETE", "LUVAS"]
+  },
+  {
+    "id": 11,
+    "nome": "Linha de Montagem A",
+    "episRequeridos": ["OCULOS"]
+  }
+]

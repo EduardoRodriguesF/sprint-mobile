@@ -1,0 +1,22 @@
+[
+  {
+    "id": 100,
+    "nome": "João Silva",
+    "matricula": "JS100",
+    "cargo": "Operador",
+    "setor": "Logística",
+    "certificados": [
+      { "id": 1, "nome": "Treinamento EPI", "dataEmissao": "2023-05-01" }
+    ]
+  },
+  {
+    "id": 101,
+    "nome": "Maria Santos",
+    "matricula": "MS101",
+    "cargo": "Técnica",
+    "setor": "Manutenção",
+    "certificados": [
+      { "id": 2, "nome": "NR-10", "dataEmissao": "2022-11-10" }
+    ]
+  }
+]

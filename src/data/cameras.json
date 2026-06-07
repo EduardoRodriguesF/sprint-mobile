@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "nomeExibicao": "Entrada Principal",
+    "uri": "rtsp://192.168.0.10/stream1"
+  },
+  {
+    "id": 2,
+    "nomeExibicao": "Pátio de Carga",
+    "uri": "rtsp://192.168.0.11/stream1"
+  }
+]
